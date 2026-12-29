@@ -81,3 +81,7 @@ mongoose.connect(process.env.MONGODB_URI)
     .catch(error => {
         console.error('MongoDB connection error:', error.message);
     });
+// Home route
+app.get('/', (req, res) => {
+    res.send('Student API is running');
+});
