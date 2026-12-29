@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FSD Workshop-I Experiments
 
 - Name: Aswin Singh
@@ -17,3 +18,6 @@
 10. Git and GitHub
 11. Docker
 12. MERN Student System
+=======
+# FSD-Workshop-1-experiments
+>>>>>>> origin/main
